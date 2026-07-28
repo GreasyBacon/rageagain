@@ -6,7 +6,8 @@
   "scripts": {
     "test": "jest",
     "debug": "tsc && node --inspect ./dist/index.js",
-    "start": "tsc && node ./dist/index.js"
+    "start": "tsc && node ./dist/index.js",
+    "backfill": "tsc && node ./dist/backfill/index.js"
   },
   "author": "Patrick Galbraith",
   "license": "AGPL-3.0-only",

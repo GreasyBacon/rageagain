@@ -11,6 +11,35 @@ export const dateFormat = (d: Date) => {
 }
 
 /**
+ * Parses a 'yyyy-mm-dd' string into a date at LOCAL midnight.
+ *
+ * `new Date('2024-08-19')` is parsed as UTC midnight, whereas dates derived
+ * from playlist slugs and titles are local midnight. Comparing the two silently
+ * excludes boundary dates in any timezone ahead of UTC, so date range bounds
+ * must be built this way.
+ *
+ * @param value Date string in 'yyyy-mm-dd' form
+ */
+export const parseLocalDate = (value: string): Date | null => {
+  const parts = value.trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/)
+
+  if (!parts)
+    return null
+
+  const year = +parts[1]
+  const month = +parts[2]
+  const day = +parts[3]
+
+  const date = new Date(year, month - 1, day, 0, 0, 0, 0)
+
+  // Rejects rolled-over dates such as '2024-02-31'
+  if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day)
+    return null
+
+  return date
+}
+
+/**
  * Converts AM/PM to 24 hour time.
  * E.g. "2:30 pm" will be converted to "14:30:00"
  * @param time

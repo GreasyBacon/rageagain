@@ -1,0 +1,728 @@
+[
+  {
+    "artist": "KATE CEBERANO",
+    "song": "Bedroom Eyes",
+    "label": "Mushroom",
+    "timeslot": "23:00:00"
+  },
+  {
+    "artist": "AMII STEWART",
+    "song": "Knock On Wood",
+    "label": "RCA Victor",
+    "timeslot": "23:00:00"
+  },
+  {
+    "artist": "SHAKESPEAR'S SISTER",
+    "song": "You're History",
+    "label": "Polydor",
+    "timeslot": "23:00:00"
+  },
+  {
+    "artist": "PRINCE",
+    "song": "Alphabet St.",
+    "label": "Warner",
+    "timeslot": "23:00:00"
+  },
+  {
+    "artist": "WORLD PARTY",
+    "song": "Ship Of Fools",
+    "label": "EMI",
+    "timeslot": "23:00:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "Brave",
+    "label": null,
+    "timeslot": "23:00:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "Love Dimension",
+    "label": null,
+    "timeslot": "23:00:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "Young Boys Are My Weakness",
+    "label": null,
+    "timeslot": "23:30:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "Change",
+    "label": null,
+    "timeslot": "23:30:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "I Won't Let You Down",
+    "label": "Mushroom",
+    "timeslot": "23:30:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "Pash",
+    "label": "Mushroom",
+    "timeslot": "23:30:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "See Right Through",
+    "label": null,
+    "timeslot": "23:30:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "That's What I Call Love",
+    "label": null,
+    "timeslot": "23:30:00"
+  },
+  {
+    "artist": "KATE CEBERANO",
+    "song": "True Romantic",
+    "label": "Mushroom",
+    "timeslot": "23:30:00"
+  },
+  {
+    "artist": "JENNY MORRIS - LIVE ON COUNTDOWN REVOLUTION",
+    "song": "She Has To Be Loved",
+    "label": "Warner",
+    "timeslot": "00:00:00"
+  },
+  {
+    "artist": "YELLO feat SHIRLEY BASSEY",
+    "song": "The Rhythm Divine",
+    "label": null,
+    "timeslot": "00:00:00"
+  },
+  {
+    "artist": "BOB GELDOF",
+    "song": "The Great Song Of Indifference",
+    "label": "Polydor",
+    "timeslot": "00:00:00"
+  },
+  {
+    "artist": "HUNTERS & COLLECTORS",
+    "song": "Throw Your Arms Around Me",
+    "label": "Mushroom",
+    "timeslot": "00:00:00"
+  },
+  {
+    "artist": "MARTHA & THE VANDELLAS",
+    "song": "Dancing In The Streets",
+    "label": "EMI",
+    "timeslot": "00:00:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "You I Know",
+    "label": "WEA",
+    "timeslot": "00:00:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "Body and Soul",
+    "label": "Warner",
+    "timeslot": "00:30:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "Street Of Love",
+    "label": "East West Records",
+    "timeslot": "00:30:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "Self Deceiver",
+    "label": "WEA",
+    "timeslot": "00:30:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "Piece Of My Heart",
+    "label": "WEA",
+    "timeslot": "00:30:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "Break In The Weather",
+    "label": "Warner",
+    "timeslot": "00:30:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "The Price I Pay",
+    "label": "BMG",
+    "timeslot": "00:30:00"
+  },
+  {
+    "artist": "JENNY MORRIS",
+    "song": "Downtime",
+    "label": "Independent",
+    "timeslot": "00:30:00"
+  },
+  {
+    "artist": "GEOFFREY GURRUMUL YUNUPINGU - LIVE",
+    "song": "Djarimirri",
+    "label": "Skinnyfish Music",
+    "timeslot": "01:00:00"
+  },
+  {
+    "artist": "GEOFFREY GURRUMUL YUNUPINGU - LIVE",
+    "song": "Bapa",
+    "label": "Skinnyfish Music",
+    "timeslot": "01:00:00"
+  },
+  {
+    "artist": "GEOFFREY GURRUMUL YUNUPINGU - LIVE",
+    "song": "Wiyathul",
+    "label": "Skinnyfish Music",
+    "timeslot": "01:00:00"
+  },
+  {
+    "artist": "GEOFFREY GURRUMUL YUNUPINGU",
+    "song": "Gurrumul History (I Was Born Blind)",
+    "label": "Independent",
+    "timeslot": "01:00:00"
+  },
+  {
+    "artist": "GURRUMUL AND BLUE KING BROWN",
+    "song": "Gathu Mawula",
+    "label": "Lion House Records",
+    "timeslot": "01:00:00"
+  },
+  {
+    "artist": "GURRUMUL",
+    "song": "Jesu",
+    "label": "MGM",
+    "timeslot": "01:00:00"
+  },
+  {
+    "artist": "GURRUMUL",
+    "song": "Gopuru",
+    "label": "Skinnyfish Music",
+    "timeslot": "01:00:00"
+  },
+  {
+    "artist": "YOTHU YINDI",
+    "song": "Treaty",
+    "label": "Mushroom",
+    "timeslot": "01:30:00"
+  },
+  {
+    "artist": "SALTWATER BAND",
+    "song": "Bolu",
+    "label": "Skinnyfish Music",
+    "timeslot": "01:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Calypso",
+    "label": "Polydor",
+    "timeslot": "01:30:00"
+  },
+  {
+    "artist": "THE BEACH BOYS",
+    "song": "I Get Around",
+    "label": "EMI",
+    "timeslot": "01:30:00"
+  },
+  {
+    "artist": "BRONSKI BEAT",
+    "song": "Smalltown Boy",
+    "label": "Polydor",
+    "timeslot": "01:30:00"
+  },
+  {
+    "artist": "THE CARPENTERS",
+    "song": "Calling Occupants Of Interplanetary Craft",
+    "label": "Polydor",
+    "timeslot": "01:30:00"
+  },
+  {
+    "artist": "DE LA SOUL",
+    "song": "A Rollerskating Jam Named Saturdays",
+    "label": "Mushroom",
+    "timeslot": "01:30:00"
+  },
+  {
+    "artist": "THE MEANIES",
+    "song": "Scum",
+    "label": "Shock",
+    "timeslot": "02:00:00"
+  },
+  {
+    "artist": "CHAKA KHAN & RUFUS",
+    "song": "Ain't Nobody",
+    "label": "Warner",
+    "timeslot": "02:00:00"
+  },
+  {
+    "artist": "ERIC B & RAKIM",
+    "song": "Paid In Full (Universal",
+    "label": "MCA)",
+    "timeslot": "02:00:00"
+  },
+  {
+    "artist": "ROGER VOUDOURIS",
+    "song": "Get Used To It",
+    "label": "Rage",
+    "timeslot": "02:00:00"
+  },
+  {
+    "artist": "PUBLIC ENEMY",
+    "song": "Night Of The Living Baseheads",
+    "label": "Sony",
+    "timeslot": "02:00:00"
+  },
+  {
+    "artist": "ADAM & THE ANTS",
+    "song": "Stand and Deliver",
+    "label": "Universal",
+    "timeslot": "02:00:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Sam Gribbles",
+    "label": "Polydor",
+    "timeslot": "02:00:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Monty",
+    "label": "Polydor",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Spanish Galleon",
+    "label": "Polydor",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Run",
+    "label": "Shock",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Buy Me A Pony",
+    "label": "Polydor",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Joyce's Hut",
+    "label": "Polydor",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Hot Water and Milk",
+    "label": "Polydor",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Gloken Pop (Universal",
+    "label": "MCA)",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Shazam",
+    "label": "Polydor",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Black Betty",
+    "label": "Universal",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Tonite",
+    "label": "Universal",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "F**ken Awesome",
+    "label": "Universal",
+    "timeslot": "02:30:00"
+  },
+  {
+    "artist": "SPIDERBAIT",
+    "song": "Arse Huggin' Pants",
+    "label": "Universal",
+    "timeslot": "03:00:00"
+  },
+  {
+    "artist": "VIKA & LINDA",
+    "song": "When Will You Fall For Me?",
+    "label": "Mushroom",
+    "timeslot": "03:00:00"
+  },
+  {
+    "artist": "VIKA AND LINDA",
+    "song": "Hard Love",
+    "label": "Mushroom",
+    "timeslot": "03:00:00"
+  },
+  {
+    "artist": "VIKA & LINDA",
+    "song": "Raise Your Hand",
+    "label": "Bloodlines",
+    "timeslot": "03:00:00"
+  },
+  {
+    "artist": "VIKA & LINDA",
+    "song": "My Heart Is In The Wrong Place",
+    "label": "Bloodlines",
+    "timeslot": "03:00:00"
+  },
+  {
+    "artist": "VIKA & LINDA",
+    "song": "Where Do You Come From?",
+    "label": "Mushroom",
+    "timeslot": "03:00:00"
+  },
+  {
+    "artist": "VIKA & LINDA",
+    "song": "Bliss",
+    "label": "Mushroom",
+    "timeslot": "03:00:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Second Solution",
+    "label": "MDS",
+    "timeslot": "03:30:00"
+  },
+  {
+    "artist": "MIDNIGHT OIL - LIVE IN CONCERT",
+    "song": "Don't Wanna Be The One",
+    "label": "Sony",
+    "timeslot": "03:30:00"
+  },
+  {
+    "artist": "THE ROLLING STONES",
+    "song": "Jumping Jack Flash",
+    "label": "Sony",
+    "timeslot": "03:30:00"
+  },
+  {
+    "artist": "BON JOVI",
+    "song": "Living On A Prayer",
+    "label": "Mercury",
+    "timeslot": "03:30:00"
+  },
+  {
+    "artist": "SUBLIME",
+    "song": "Date Rape",
+    "label": "Mushroom",
+    "timeslot": "03:30:00"
+  },
+  {
+    "artist": "THE JAM",
+    "song": "Eton Rifles",
+    "label": "Polydor",
+    "timeslot": "03:30:00"
+  },
+  {
+    "artist": "BRIAN SETZER ORCHESTRA",
+    "song": "Jump, Jive And Wail (Universal",
+    "label": "MCA)",
+    "timeslot": "03:30:00"
+  },
+  {
+    "artist": "SUICIDAL TENDENCIES",
+    "song": "You Can't Bring Me Down",
+    "label": "Sony",
+    "timeslot": "04:00:00"
+  },
+  {
+    "artist": "MANIC STREET PREACHERS",
+    "song": "Little Baby Nothing",
+    "label": "Sony",
+    "timeslot": "04:00:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Save The Day",
+    "label": "EMI",
+    "timeslot": "04:00:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Prisoner Of Society",
+    "label": "MDS",
+    "timeslot": "04:00:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "All Torn Down",
+    "label": "EMI",
+    "timeslot": "04:00:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Pictures In The Mirror",
+    "label": "EMI",
+    "timeslot": "04:00:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Roll On",
+    "label": "EMI",
+    "timeslot": "04:00:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "What's On Your Radio",
+    "label": "EMI",
+    "timeslot": "04:30:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "One Said To The Other",
+    "label": "EMI",
+    "timeslot": "04:30:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Who's Gonna Save Us?",
+    "label": "EMI",
+    "timeslot": "04:30:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "White Noise",
+    "label": "Universal",
+    "timeslot": "04:30:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Nothing Lasts Forever",
+    "label": "EMI",
+    "timeslot": "04:30:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Wake Up",
+    "label": "EMI",
+    "timeslot": "04:30:00"
+  },
+  {
+    "artist": "THE LIVING END",
+    "song": "Rising Sun",
+    "label": "Warner",
+    "timeslot": "04:30:00"
+  },
+  {
+    "artist": "REBECCA BLACK",
+    "song": "Speakerphone",
+    "label": "Independent",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "ELECTRIC CALLBOY ft. THE OFFSPRING",
+    "song": "Let The Good Times Roll",
+    "label": "Century Media Records",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "DMA'S",
+    "song": "Hurricane",
+    "label": "Sony",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "ANGUS & JULIA STONE",
+    "song": "Karaoke Bar",
+    "label": "Virgin Music Australia",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "SOUTH SUMMIT",
+    "song": "HEARTLESS",
+    "label": "Independent",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "THE AVALANCHES ft. JAMIE XX",
+    "song": "Every Single Weekend",
+    "label": "Modular",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "OCEAN SLEEPER",
+    "song": "Peace When I'm Dead",
+    "label": null,
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "BRUTALISMUS 3000",
+    "song": "Gore Louvre",
+    "label": "LIVE FROM EARTH / COLUMBIA",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "MOCK MEDIA",
+    "song": "Mock City Rock",
+    "label": "Mac's Record Label",
+    "timeslot": "05:00:00"
+  },
+  {
+    "artist": "ALYSSA",
+    "song": "Walk With The Elders",
+    "label": "Independent",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "THE MOVING STILLS",
+    "song": "Rock Band",
+    "label": "Independent",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "HOLLY HEBE",
+    "song": "Crying Your Eyes Out",
+    "label": "Independent",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "CROOKED COLOURS",
+    "song": "Oxford",
+    "label": "Sweat It Out",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "WISHY",
+    "song": "Lovesick",
+    "label": "Winspear",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "HORSEGIIRL",
+    "song": "THAT'S MY BEACH!",
+    "label": "RCA",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "SWAPMEET",
+    "song": "2 C U",
+    "label": "Winspear",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "ALEX THE ASTRONAUT",
+    "song": "Business Man",
+    "label": "Independent",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "BAKER BOY",
+    "song": "CURSE",
+    "label": "Island Records",
+    "timeslot": "05:30:00"
+  },
+  {
+    "artist": "BODY TYPE",
+    "song": "Mulberry",
+    "label": "Poison City Records",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "VACATIONS",
+    "song": "Holy Grail",
+    "label": "No Fun Records",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "BABYCCINO",
+    "song": "Violent Fate",
+    "label": "Independent",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "CHOIR BOY",
+    "song": "I'll Always Let You Down",
+    "label": "Dais Records",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "GRACE ROBINSON",
+    "song": "harder than you think",
+    "label": "Independent",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "WILLIAM CRIGHTON",
+    "song": "Horizon",
+    "label": "Independent",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "JUNGLE",
+    "song": "The Wave",
+    "label": "Caiola Records",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "EZRA COLLECTIVE ft. PA SALIEU",
+    "song": "Only Love",
+    "label": "Mushroom",
+    "timeslot": "06:00:00"
+  },
+  {
+    "artist": "KID PHARAOH",
+    "song": "Let the Blood Spill",
+    "label": "Farmer And The Owl",
+    "timeslot": "06:30:00"
+  },
+  {
+    "artist": "SPACEY JANE",
+    "song": "I Never See Her",
+    "label": "Independent / AWAL",
+    "timeslot": "06:30:00"
+  },
+  {
+    "artist": "KOADY",
+    "song": "landscaper",
+    "label": null,
+    "timeslot": "06:30:00"
+  },
+  {
+    "artist": "ALICE BARLOW",
+    "song": "In A Vice",
+    "label": "Domino",
+    "timeslot": "06:30:00"
+  },
+  {
+    "artist": "LA PRIEST",
+    "song": "Into The Sky",
+    "label": "Domino",
+    "timeslot": "06:30:00"
+  },
+  {
+    "artist": "PEKING DUK ft. PHANTOGRAM",
+    "song": "Forever",
+    "label": "Independent",
+    "timeslot": "06:30:00"
+  },
+  {
+    "artist": "HELLCAT SPEEDRACER",
+    "song": "Minutes of You",
+    "label": "Island Records",
+    "timeslot": "06:30:00"
+  },
+  {
+    "artist": "EVANESCENCE",
+    "song": "Who Will You Follow",
+    "label": "Columbia",
+    "timeslot": "06:30:00"
+  }
+]
