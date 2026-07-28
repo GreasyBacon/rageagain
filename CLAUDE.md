@@ -365,22 +365,49 @@ Traps worth remembering, all of which bit during development:
   (real article ids are 7-9 digits).
 - Guard against `Date` rolling over impossible slug dates (`31-february`) into the next month.
 
-### Backfill result (sandboxed, 2026-07-28)
+### Data restored 2026-07-28
+
+Committed on branch `restore-data-pipeline`, from two runs:
 
 | Metric | Value |
 |---|---|
-| Playlists written | 899 (2022-05-08 → 2026-02-08) |
-| Tracks added | 32,240 |
-| Malformed tracks | 0 |
-| Bad timeslots / missing titles / path-date mismatches | 0 |
-| Duplicate URLs introduced | 0 |
-| Index | 4,574 → 5,473 playlists |
-| Null label rate | 3.2% (in line with the ~2-6% norm) |
+| Playlists added | 1,149 — 250 from the collection API, 899 from the backfill |
+| Date range | 2022-05-08 → 2026-07-30 |
+| Tracks added | 41,277 |
+| Malformed / empty / bad timeslot / missing title | 0 |
+| Duplicate URLs / path-date mismatches | 0 |
+| Index | 4,574 → 5,723 playlists |
+| Null label rate | 3.8% (in line with the ~2-6% norm) |
 
 **Pre-existing data issue, not caused by the backfill:** the index already contains 15 URLs mapped
 to more than one playlist file, left over from the original MySQL migration. Some are plausible
 (`2004/12/31.json` + `_2`), but at least one is a genuine error — `2007/01/26.json` and
-`2013/03/16_night.json` share `.../rage/archive/s1975168.htm`. Worth a separate cleanup.
+`2013/03/16_night.json` share `.../rage/archive/s1975168.htm`. Left alone deliberately.
+
+### Still missing: 2026-02-09 to 2026-03-05
+
+25 dates, roughly 40 playlists. Deliberately left open. **When the Wayback Machine eventually
+archives those pages, `npm run backfill` will pick them up with no new code.**
+
+Everything below has already been ruled out — do not spend time re-checking:
+
+| Approach | Outcome |
+|---|---|
+| Wayback CDX, with and without `filter=statuscode:200` | No gap URLs at all |
+| Wayback snapshot of `/rage/playlist` (2026-03-09) | An `iview` JS shell; the playlist list loads client-side, so the archived HTML contains nothing |
+| Wayback captures of the collection API | Only 2026-02-08 and 2026-04-04+, and only page 1 (no `offset` params captured) |
+| ABC first-party search | `search.abc.net.au` redirects to the `discover.abc.net.au` SPA; no reachable JSON endpoint |
+| ABC sitemap | `sitemap-rage-0.xml.gz` has 320 URLs but only one playlist |
+| Keyless metasearch (3 SearxNG instances) | JSON output disabled / 403 / 429 |
+
+A genuinely useful capability found along the way: **`https://www.abc.net.au/<any-path>/<id>` returns
+a 308 to the canonical URL**, so an article id alone reveals its full slug and date. Handy for
+repairing a known id, but *not* a way to enumerate the gap — the id span across it is 111,382
+(106312548 → 106423930) and rage playlists are ~0.04% of ABC's article ids, so finding them would
+take thousands of requests.
+
+The remaining route is a web search index. Google Programmable Search would need ~10-15
+site-restricted queries, well inside its 100/day free tier, but requires an API key and a `cx`.
 
 ## Known rough edges
 
